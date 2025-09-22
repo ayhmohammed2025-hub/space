@@ -1,0 +1,352 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0c0c1c;
+    color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+h1, h2 {
+    text-align: center;
+    margin: 0;
+    padding: 20px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #1f1f2e;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    display: block;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    background-color: #2196f3;
+}
+
+/* Hamburger Menu for Mobile */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger div {
+    width: 25px;
+    height: 3px;
+    background-color: #ffffff;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+}
+
+/* Mobile Navigation Menu */
+.navbar ul.mobile-nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #1f1f2e;
+}
+
+.navbar ul.mobile-nav li {
+    display: block;
+    text-align: center;
+}
+
+.navbar ul.mobile-nav li a {
+    padding: 14px;
+    width: 100%;
+}
+
+/* Show Mobile Nav when active */
+.navbar.active ul.mobile-nav {
+    display: flex;
+}
+
+/* Display hamburger on small screens */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar.active ul {
+        display: none;
+    }
+
+    .navbar.active ul.mobile-nav {
+        display: flex;
+    }
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #1f1f2e, #292948);
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    margin-top: 60px; /* Adjust for fixed navbar */
+}
+.sperator {
+    background: linear-gradient(to right, #1f1f2e, #292948);
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    margin-top: 60px; /* Adjust for fixed navbar */
+}
+
+.header-content h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.header-content p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+
+/* Add space for fixed navbar */
+body {
+    padding-top: 60px; /* Space equal to the navbar height */
+}
+
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+.gallery-grid .review {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+	 text-align: center;
+}
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form label {
+    margin: 10px 0 5px;
+}
+
+form input, form textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #2196f3;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #176abf;
+}
+
+/* Text Animation */
+.animated-text {
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Footer */
+footer {
+    background-color: #1f1f2e;
+    text-align: center;
+    padding: 20px;
+    color: #ffffff;
+}
+
+/* Styles for the dialog */
+#login-form-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#login-form {
+    background: #1f1f2e;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#login-form h2 {
+    margin-top: 0;
+}
+
+#login-form label {
+    display: block;
+    margin-top: 10px;
+}
+
+#login-form input {
+    width: calc(100% - 20px);
+    padding: 8px;
+    margin-top: 5px;
+}
+
+#login-form button {
+    background: #007bff;
+    border: none;
+    color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+#login-form button:hover {
+    background: #0056b3;
+}
+
+#login-form button#close-login {
+    background: #ccc;
+    color: #000;
+    margin-top: 10px;
+}
+
+#login-form button#close-login:hover {
+    background: #bbb;
+}
+
+button {
+    background: #007bff;
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#logo {
+    width: 50px;
+    margin-right: 20px;
+}
+
+.footer-content a {
+    margin: 0 10px; 
+    color: #ffff; 
+    font-size: 24px; 
+    text-decoration: none;
+}
+
+.footer-content a:hover {
+    color: #007BFF; /* Change color on hover */
+}
+
+   
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(135deg, #3a3d5d, #1a1a2e);
+}
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+th {
+    background-color: #2a2d4f;
+    font-size: 1.2em;
+}
+td {
+    background-color: #2a2d4f;
+    transition: background-color 0.3s;
+}
+td:hover {
+    background-color: #3a3d5d;
+}
